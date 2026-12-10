@@ -9,7 +9,6 @@
 <meta name="apple-mobile-web-app-title" content="天氣儀表板">
 <meta name="theme-color" content="#060D1A">
 <title>城市即時氣象儀表板</title>
-<link rel="apple-touch-icon" id="touchIcon" href="data:image/svg+xml,%3Csvg xmlns='http://w3.org' viewBox='0 0 180 180'%3E%3Crect width='180' height='180' fill='%23060D1A'/%3E%3Ccircle cx='90' cy='90' r='34' fill='%2338BDF8'/%3E%3C/svg%3E">
 <style>
 :root{--bg:#060D1A;--card:rgba(15,33,62,.62);--line:rgba(56,189,248,.28);--acc:#38BDF8;--tx:#EAF4FF;--mu:#8FA7C4}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
@@ -122,5 +121,11 @@ h2{font-size:15px;color:var(--mu);font-weight:500;margin:18px 4px 8px}
   </section>
 
   <h2>環境指標</h2>
-  <section class="grid">
-    <div class="card"><div class="lb">空氣品質 AQI</div><div class="v" id="aqi">--</div><span class="tag" id="aqiT">—</span><div class="sub">PM2.5 <b id="pm">--</b> µg/m³</div></div>
+  <section class="grid" id="envGrid"></section>
+
+  <h2>日月雙軌</h2>
+  <section class="card">
+    <svg id="arc" viewBox="0 0 300 124">
+      <path d="M24 112A126 104 0 0 1 276 112" fill="none" stroke="rgba(253,230,138,.25)" stroke-width="2" stroke-dasharray="4 5"/>
+      <path id="sunArcOn" fill="none" stroke="#FDE68A" stroke-width="3" stroke-linecap="round"/>
+      <path d="M56 112A94 74 0 0 1 244 112" fill="none" stroke="rgba(125,211,252,.25)" stroke-width="2" stroke-dasharray="3 4"/>
